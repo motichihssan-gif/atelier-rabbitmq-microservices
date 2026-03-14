@@ -1,0 +1,25 @@
+{
+  "name": "admin-ui",
+  "version": "1.0.0",
+  "description": "Admin UI - RabbitMQ Monitoring",
+  "main": "adminui.js",
+  "scripts": {
+    "start": "node adminui.js",
+    "dev": "nodemon adminui.js"
+  },
+  "keywords": [
+    "rabbitmq",
+    "admin",
+    "monitoring"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "cors": "^2.8.6",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

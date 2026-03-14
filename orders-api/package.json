@@ -1,0 +1,26 @@
+{
+  "name": "orders-api",
+  "version": "1.0.0",
+  "description": "Orders API - RabbitMQ Producer",
+  "main": "orderapi.js",
+  "scripts": {
+    "start": "node orderapi.js",
+    "dev": "nodemon orderapi.js"
+  },
+  "keywords": [
+    "rabbitmq",
+    "orders",
+    "microservices"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "axios": "^1.13.6",
+    "cors": "^2.8.6",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
